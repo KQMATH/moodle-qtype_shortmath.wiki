@@ -28,7 +28,7 @@ by WYSIWYG editor.
 
 To ease the LaTeX authoring, the WYSIWYG editor might be available from the question editing form at a later stage. However, for now, the LaTeX must be manually authored.
 
-One trick to speed up the authoring process, is to [preview the question](https://github.com/KQMATH/moodle-qtype_shortmath/wiki/Authoring-a-question#question-preview) and use it's WYSIWYG editor.
+One trick to speed up the authoring process, is to [preview the question](https://github.com/KQMATH/moodle-qtype_shortmath/wiki/Authoring-a-question#question-preview) and use it's WYSIWYG editor. Check it out [here](https://github.com/KQMATH/moodle-qtype_shortmath/wiki/Tips#latex-generation-for-correct-answers).
 
 ### Wildcard
 '*' can be used as a wildcard to match any characters.
