@@ -12,9 +12,9 @@ All questions must have a name. Use something meaningful so it will be easy to i
 ## Question text
 The question text is the actual question. Here, Moodle provides feature rich text editors; supporting both mathematical formulas, images etc. Be creative!
 
-## Answers
+## [Correct answers](https://github.com/KQMATH/moodle-qtype_shortmath/wiki/Correct-answers)
 1. You must provide at least one possible correct answer
-2. The [correct answers](https://github.com/KQMATH/moodle-qtype_shortmath/wiki/Correct-answers) must be written in a valid latex math format.
+2. The correct answers must be written in a valid latex math format.
 3. Answers left blank will not be used.
 4. '*' can be used as a wildcard to match any characters.
 5. The first matching answer will be used to determine the score and feedback.
