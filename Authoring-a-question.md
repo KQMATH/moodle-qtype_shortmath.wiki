@@ -4,8 +4,7 @@ Navigate to the question bank and create a new question.
 
 1. The "question name".
 2. The "question text", which is shown to the student.
-3. The teacher's "model answer", (inside "Input: ans1" on a default question).
-4. A test of "correctness".
+3. The teacher's "correct answer(s)".
 
 ## Question name
 All questions must have a name. Use something meaningful so it will be easy to identify later.
