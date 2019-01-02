@@ -1,4 +1,4 @@
-# Tips
+# Tips and tricks
 ## LaTeX generation for correct answer(s)
 To speed up the authoring process, one may preview the question and use its WYSIWYG editor.
 
