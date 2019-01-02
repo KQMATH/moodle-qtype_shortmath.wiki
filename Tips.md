@@ -5,4 +5,4 @@ To speed up the authoring process, one may preview the question and use its WYSI
 1. Open the [question preview](https://github.com/KQMATH/moodle-qtype_shortmath/wiki/Authoring-a-question/_edit#question-preview).
 2. Write the wanted mathematical expression into the WYSIWYG editor.
 3. Submit/check the answer.
-4. Copy the submitted answer from the bottom of the row "Action", under "Response history". Be sure to remove the prefix `\[` and the postfix `\]`.
+4. Copy the submitted answer from the bottom of the row "Action", under "Response history". Be sure to remove the prefix `\[` and the postfix `\]` from the copied response.
