@@ -9,4 +9,6 @@ To speed up the authoring process, one may preview the question and use its WYSI
 
 [[/assets/images/tip_latex_generation.gif|alt=Demo of the four steps in the tip "LaTeX generation for correct answer(s)"]]
 
-5. Paste the copied LaTeX code into the "Answer" field in the question editing form. 
+5. Paste the copied LaTeX code into the "Answer" field in the question editing form.
+
+[[/assets/images/tip_latex_paste.gif|alt=Demo of the fifth step in the tip "LaTeX generation for correct answer(s)"]] 
