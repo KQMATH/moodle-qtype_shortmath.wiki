@@ -19,5 +19,8 @@ The question text is the actual question. Here, Moodle provides feature rich tex
 4. '*' can be used as a wildcard to match any characters.
 5. The first matching answer will be used to determine the score and feedback.
 
-# Question preview
+## Saving the question
+Scroll down to the bottom of the page and press the `[Save changes and continue editing]` button. If the question fails to save: carefully check for any errors, correct them and save again.
+
+## Question preview
 To speed up the testing process, scroll down the preview window and under Attempt options, make sure you have "How questions behave" set to "Adaptive Mode". If necessary, click the `[Start again with these options]` button. This will allow you to check your answers without having to Submit and Start again repeatedly.
