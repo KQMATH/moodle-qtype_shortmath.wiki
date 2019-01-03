@@ -24,7 +24,7 @@ For example, the expression
 
 will be evaluated to
 ```
-\int _1^2x\sin\left(x^2\right)dx
+\int_1^2x\sin\left(x^2\right)dx
 ```
 by WYSIWYG editor.
 
