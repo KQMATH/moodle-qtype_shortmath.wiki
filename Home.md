@@ -1,5 +1,5 @@
 # ShortMath
-ShortMath is a simple question for mathematical expressions using MathQuill.
+ShortMath is a simple question type for mathematical expressions using MathQuill.
 * [Project README](https://github.com/KQMATH/moodle-qtype_shortmath#readme)
 
 ## Where to start ##
