@@ -47,6 +47,7 @@ A student response as the following
 will be marked as correct.
 
 ## Grade
+A grade needs to be specified for the answer. This is steps of percentage, ranging from 5% to 100%. It is also possible to specify a wrong/neutral answer, by giving it a grade of "None".
 * One of the answers should have a score of 100% so it is possible to get full marks for the question.
 
 ## Feedback
