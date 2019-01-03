@@ -1,7 +1,7 @@
 # Authoring a question
+To create a new question, navigate to the "question bank". Then, click on the `[Create a new question...]`button and select the ShortMath question type.
 
-Navigate to the question bank and create a new question.
-
+A question consists of mainly three parts:
 1. The "question name".
 2. The "question text", which is shown to the student.
 3. The teacher's "correct answer(s)".
@@ -23,4 +23,4 @@ The question text is the actual question. Here, Moodle provides feature rich tex
 Scroll down to the bottom of the page and press the `[Save changes and continue editing]` button. If the question fails to save: carefully check for any errors, correct them and save again.
 
 ## Question preview
-To speed up the testing process, scroll down the preview window and under "Attempt options", make sure you have "How questions behave" set to "Adaptive Mode". If necessary, click the `[Start again with these options]` button. This will allow you to check your answers without having to Submit and Start again repeatedly.
+To speed up the question testing process, scroll down in the preview window and under "Attempt options", make sure you have "How questions behave" set to "Adaptive Mode". If necessary, click the `[Start again with these options]` button. This allows you to check answers without having to Submit and Start again repeatedly.
