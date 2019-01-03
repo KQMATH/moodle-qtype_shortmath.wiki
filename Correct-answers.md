@@ -37,5 +37,9 @@ One trick to speed up the authoring process, is to [preview the question](https:
 * One of the answers should have a score of 100% so it is possible to get full marks for the question.
 
 ## Feedback
+The specific feedback is shown to the student after the question is completed. It is optional and can be left blank. However, it is a great way to give tailored feedback to the student. Remember, in addition to correct answers, one may provide feedback for a partially correct or even wrong answer. An example of where this can be especially useful, is when there is a known common misconception or pitfall that a lot of students do struggle with.
 
 ## Multiple answers
+It is possible to create multiple answers.
+To add more answers, click the `[Blanks for 3 More Answers]`button.
+* The first matching answer will be used to determine the score and feedback.
