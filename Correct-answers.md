@@ -26,7 +26,7 @@ will be evaluated to
 ```
 \int_1^2x\sin\left(x^2\right)dx
 ```
-by WYSIWYG editor.
+by the WYSIWYG editor.
 
 To ease the LaTeX authoring, the WYSIWYG editor might be available from the question editing form at a later stage. However, for now, the LaTeX must be manually authored.
 
