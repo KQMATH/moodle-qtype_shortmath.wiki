@@ -33,6 +33,17 @@ One trick to speed up the authoring process, is to [preview the question](https:
 ### Wildcard
 '*' can be used as a wildcard to match any characters.
 
+Assume the teacher's correct answer is written as this:
+```
+2x+*
+```
+
+A student response as the following
+```
+2x+3
+```
+will be marked as correct.
+
 ## Grade
 * One of the answers should have a score of 100% so it is possible to get full marks for the question.
 
