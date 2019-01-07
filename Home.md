@@ -11,3 +11,5 @@ Welcome to the official user documentation for the [ShortMath question type](htt
 * **Administrators**
   * [Installation instructions](https://github.com/KQMATH/moodle-qtype_shortmath/wiki/Installation-instructions#installation-instructions).
 * **Developers**
+Hans Georg Schaathun <hasc@ntnu.no> (Project lead)
+André Storhaug <andr3.storhaug@gmail.com> (Initial developer)
