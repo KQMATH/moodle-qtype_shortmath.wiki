@@ -1,6 +1,7 @@
 # ShortMath
 ShortMath is a simple question type for mathematical expressions using MathQuill.
 * [Project README](https://github.com/KQMATH/moodle-qtype_shortmath#readme)
+* [Credits](https://github.com/KQMATH/moodle-qtype_shortmath/wiki/Credits)
 
 ## Where to start ##
 Welcome to the official user documentation for the [ShortMath question type](https://moodle.org/plugins/qtype_shortmath).
@@ -10,6 +11,5 @@ Welcome to the official user documentation for the [ShortMath question type](htt
 * **Students**
 * **Administrators**
   * [Installation instructions](https://github.com/KQMATH/moodle-qtype_shortmath/wiki/Installation-instructions#installation-instructions).
-* **Developers**
-  * Hans Georg Schaathun <hasc@ntnu.no> (Project lead)
-  * André Storhaug <andr3.storhaug@gmail.com> (Initial developer)
+* **[Developers](https://github.com/KQMATH/moodle-qtype_shortmath/wiki/Developer)**
+  * [Developer docs](https://github.com/KQMATH/moodle-qtype_shortmath/wiki/Developer).
