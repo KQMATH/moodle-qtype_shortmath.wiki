@@ -4,7 +4,7 @@ If you want to contribute to the development of ShortMath or report bugs then yo
 
 Be sure to read the [CONTRIBUTING.md](https://github.com/KQMATH/moodle-qtype_shortmath/blob/master/CONTRIBUTING.md)
 
-For a an overview of the past development history, please read the [CHANGELOG](https://github.com/KQMATH/moodle-qtype_shortmath/blob/master/CHANGELOG.md).
+For a an overview of the past development history, please read the [CHANGELOG.md](https://github.com/KQMATH/moodle-qtype_shortmath/blob/master/CHANGELOG.md).
 
 A lot of developer docs for Moodle question types can be found at [Moodle developer docs](https://docs.moodle.org/dev/Question_types).
 
