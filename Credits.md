@@ -6,6 +6,6 @@
 
 # User list
 
-The following institutions made use of previous versions of ShortMath.  If you are actively using ShortMath and would like to be listed below then please contact the developers.
+The following institutions made use of previous versions of ShortMath. If you are actively using ShortMath and would like to be listed below then please contact the developers.
 
 Norwegian University of Science and Technology (NTNU): The home of ShortMath. Contact [Hans Georg Schaathun](mailto:hasc@ntnu.no).
