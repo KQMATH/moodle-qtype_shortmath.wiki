@@ -2,7 +2,7 @@
 
 * **Project lead**: [Hans Georg Schaathun](http://www.hg.schaathun.net) <hasc@ntnu.no> of the Norwegian University of Science and Technology.
 
-* **Initial developer**: [André Storhaug](https://github.com/andstor) <andr3.storhaug@gmail.com> of the Norwegian University of Science and Technology.
+* **Developer**: [André Storhaug](https://github.com/andstor) <andr3.storhaug@gmail.com> of the Norwegian University of Science and Technology.
 
 # User list
 
