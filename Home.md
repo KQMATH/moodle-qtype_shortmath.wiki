@@ -13,3 +13,4 @@ Welcome to the official user documentation for the [ShortMath question type](htt
   * [Installation instructions](https://github.com/KQMATH/moodle-qtype_shortmath/wiki/Installation-instructions#installation-instructions).
 * **[Developers](https://github.com/KQMATH/moodle-qtype_shortmath/wiki/Developer)**
   * [Developer docs](https://github.com/KQMATH/moodle-qtype_shortmath/wiki/Developer).
+  * [Languages](https://github.com/KQMATH/moodle-qtype_shortmath/wiki/Languages).
