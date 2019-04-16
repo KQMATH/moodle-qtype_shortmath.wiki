@@ -4,6 +4,11 @@
 
 * **Developer**: [André Storhaug](https://github.com/andstor) <andr3.storhaug@gmail.com> of the Norwegian University of Science and Technology.
 
+# Translation of the CAPQuiz Project
+ShortMath is released in many languages, using Moodle's AMOS language system. Details of how to translate ShortMath, are given on the [languages](https://github.com/KQMATH/moodle-qtype_shortmath/wiki/Languages) developer's page.
+
+  * EN: English, by [André Storhaug](https://github.com/andstor)
+
 # User list
 
 The following institutions made use of previous versions of ShortMath. If you are actively using ShortMath and would like to be listed below then please contact the developers.
