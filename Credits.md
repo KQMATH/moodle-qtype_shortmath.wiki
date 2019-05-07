@@ -8,6 +8,8 @@
 ShortMath is released in many languages, using Moodle's AMOS language system. Details of how to translate ShortMath, are given on the [languages](https://github.com/KQMATH/moodle-qtype_shortmath/wiki/Languages) developer's page.
 
   * EN: English, by [André Storhaug](https://github.com/andstor)
+  * ES_MX: Spanish (Mexico)
+  * PT: Português
 
 # User list
 
