@@ -5,7 +5,7 @@ ShortMath has been translated into the following languages:
 * Spanish (Mexico)
 * Português
 
-Details of who translated ShortMath are given under [credits](https://github.com/KQMATH/moodle-qtype_shortmath/wiki/Credits#translation-of-the-shortmath-project). If you need these languages please contact the developers for more details of the status of this work.
+Details of who translated ShortMath are given under [credits](https://github.com/KQMATH/moodle-qtype_shortmath/wiki/Credits#translation-of-the-shortmath-project). If you need other languages please contact the developers for more details of the status of this work.
 
 # How to translate ShortMath
 
